@@ -4,8 +4,8 @@
   "tag": "v0.4.0",
   "apkName": "celldc-node-v0.4.0.apk",
   "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.0/celldc-node-v0.4.0.apk",
-  "sizeBytes": 52505790,
-  "sha256": "2d23221c0b0e15b8bc28fc55783237cd0b42f96bdb79ed6767a9f36ec9635d6d",
-  "publishedAt": "2026-12-01T13:51:51Z",
-  "notes": "- fix(app): targetSdk 35 엣지투엣지 — 상태바·내비바 인셋만큼 비켜 그리기"
+  "sizeBytes": 52505962,
+  "sha256": "dbdce244370bba8234cf278d9a0fc5804f9f7e9e79e7a2512d704e56e7c4c628",
+  "publishedAt": "2026-12-01T13:56:44Z",
+  "notes": "- test(agent): monitor 통합 테스트의 1ms 경계 흔들림 제거"
 }
