@@ -1,11 +1,11 @@
 {
-  "versionCode": 4,
-  "versionName": "0.3.0",
-  "tag": "v0.3.0",
-  "apkName": "celldc-node-v0.3.0.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.0/celldc-node-v0.3.0.apk",
-  "sizeBytes": 52216287,
-  "sha256": "53dca85dcdc335996056e83ab09a1d588273e27e79c38978c2dba3f2c8562034",
-  "publishedAt": "2026-12-01T01:00:07Z",
-  "notes": "- fix(build): release 빌드의 lint ExpiredTargetSdkVersion 차단 해제(사이드로드 배포)"
+  "versionCode": 5,
+  "versionName": "0.3.1",
+  "tag": "v0.3.1",
+  "apkName": "celldc-node-v0.3.1.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.1/celldc-node-v0.3.1.apk",
+  "sizeBytes": 52249561,
+  "sha256": "2c6e7b6b5a68285fa4599c42e1d60f8442c1527a5d45c12c0de88a2034ebe69e",
+  "publishedAt": "2026-12-01T01:21:46Z",
+  "notes": "- fix(agent): 같은 모델 폰을 이름으로 구분할 때 노드 id가 겹치던 문제"
 }
