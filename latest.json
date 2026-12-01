@@ -1,11 +1,20 @@
 {
-  "versionCode": 15,
-  "versionName": "0.4.1",
-  "tag": "v0.4.1",
-  "apkName": "celldc-node-v0.4.1.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.1/celldc-node-v0.4.1.apk",
-  "sizeBytes": 52533614,
-  "sha256": "6c86fef0e48f8ddfe52489906510251b78d2ae417113a99ca10a76a6a0132deb",
-  "publishedAt": "2026-12-01T14:59:25Z",
-  "notes": "- chore: JVM 크래시 덤프(hs_err_pid/replay_pid)를 저장소에서 빼고 .gitignore에 추가"
+  "versionCode": 16,
+  "versionName": "0.4.2",
+  "tag": "v0.4.2",
+  "apkName": "celldc-node-v0.4.2.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-node-v0.4.2.apk",
+  "sizeBytes": 52568385,
+  "sha256": "42937c5f22f2e32894671c916745caf1c57d17de753e9cda3b70791cf6321207",
+  "publishedAt": "2026-12-01T15:39:04Z",
+  "notes": "- feat(app,agent): 쾌속 OTA — 로직 JS 번들 핫스왑 (v0.4.2, versionCode 16)",
+  "agent": {
+    "version": "0.4.2",
+    "tag": "v0.4.2",
+    "bundleName": "celldc-agent-v0.4.2.zip",
+    "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-agent-v0.4.2.zip",
+    "sizeBytes": 109418,
+    "sha256": "54d9f9f3c8e75002f447d6f0d0a79c08b7ce24c1ff49198a156c6be4777182a0",
+    "publishedAt": "2026-12-01T15:39:12Z"
+  }
 }
