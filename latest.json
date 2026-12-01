@@ -5,7 +5,7 @@
   "apkName": "celldc-node-v0.3.4.apk",
   "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.4/celldc-node-v0.3.4.apk",
   "sizeBytes": 54141326,
-  "sha256": "7af8bffbb46775327d981f2e57a74d7364c4c2c6f3a602720f8ef33f79330007",
-  "publishedAt": "2026-12-01T04:42:51Z",
-  "notes": "- feat(tunnel,hub): 고정 터널 토큰 & 서브 폰 추종 (v0.3.4, versionCode 8)"
+  "sha256": "d1d0c7949e36862b3e090bb5c8ed2aea13bb5a60afdfcbb2389859a2c41e3121",
+  "publishedAt": "2026-12-01T04:49:12Z",
+  "notes": "- polish(app): 버전 배너 문구를 '메인 폰 버전(v0.3.4)과 다릅니다'로 맞추고 v 접두 정규화"
 }
