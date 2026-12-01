@@ -1,11 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "0.4.0",
-  "tag": "v0.4.0",
-  "apkName": "celldc-node-v0.4.0.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.0/celldc-node-v0.4.0.apk",
-  "sizeBytes": 52505962,
-  "sha256": "dbdce244370bba8234cf278d9a0fc5804f9f7e9e79e7a2512d704e56e7c4c628",
-  "publishedAt": "2026-12-01T13:56:44Z",
-  "notes": "- test(agent): monitor 통합 테스트의 1ms 경계 흔들림 제거"
+  "versionCode": 15,
+  "versionName": "0.4.1",
+  "tag": "v0.4.1",
+  "apkName": "celldc-node-v0.4.1.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.1/celldc-node-v0.4.1.apk",
+  "sizeBytes": 52533750,
+  "sha256": "771f5d2e35c05d29bb743eec1e78204922732d1dc8ebc40d5dd2f7ba05f469f7",
+  "publishedAt": "2026-12-01T14:48:48Z",
+  "notes": "- feat(app,agent): 하단 3탭 UI(홈·기기·설정) · 웹 관제 대시보드 /dashboard (v0.4.1, versionCode 15)"
 }
