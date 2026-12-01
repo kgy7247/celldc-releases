@@ -1,13 +1,13 @@
 {
-  "agentVersion": "0.4.2",
-  "version": "0.4.2",
-  "tag": "v0.4.2",
-  "agentBundleName": "celldc-agent-v0.4.2.zip",
-  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-agent-v0.4.2.zip",
-  "agentSizeBytes": 109418,
-  "agentSha256": "54d9f9f3c8e75002f447d6f0d0a79c08b7ce24c1ff49198a156c6be4777182a0",
+  "agentVersion": "0.4.3",
+  "version": "0.4.3",
+  "tag": "v0.4.3",
+  "agentBundleName": "celldc-agent-v0.4.3.zip",
+  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.3/celldc-agent-v0.4.3.zip",
+  "agentSizeBytes": 127343,
+  "agentSha256": "4ac8481fa4d3c38c9d6702a4289e23dc016c83d27c994a6902eee2cd29beaa7c",
   "appVersionName": "0.4.2",
   "appVersionCode": 16,
-  "publishedAt": "2026-12-01T15:39:12Z",
-  "notes": "로직 번들 0.4.2 (앱 0.4.2) — APK 설치 없이 적용"
+  "publishedAt": "2026-12-01T19:22:27Z",
+  "notes": "로직 번들 0.4.3 — GPU·NPU 감지(GET /api/capabilities) + 미니 LLM 슬롯(POST /api/llm/models, /v1/chat/completions) · APK 재설치 없음(sideload OTA)"
 }
