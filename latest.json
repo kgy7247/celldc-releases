@@ -1,11 +1,11 @@
 {
-  "versionCode": 10,
-  "versionName": "0.3.6",
-  "tag": "v0.3.6",
-  "apkName": "celldc-node-v0.3.6.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.6/celldc-node-v0.3.6.apk",
-  "sizeBytes": 54353380,
-  "sha256": "d93561ba70c82576a5857bef5b7261cd179b9a7be4426c739404fe2806288126",
-  "publishedAt": "2026-12-01T07:49:12Z",
-  "notes": "- polish(app): 관제 카드 좁은 화면 레이아웃 — 범례 가중치·기기명 말줄임"
+  "versionCode": 11,
+  "versionName": "0.3.7",
+  "tag": "v0.3.7",
+  "apkName": "celldc-node-v0.3.7.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.7/celldc-node-v0.3.7.apk",
+  "sizeBytes": 54370108,
+  "sha256": "9641424030af87c27631cc3838ee9ae4f2da8a44e193b279671dd2b6ddaefb6e",
+  "publishedAt": "2026-12-01T08:12:00Z",
+  "notes": "- docs(api): /llms.txt Cloudflare 차단 문구를 실측값으로 정정 (403 error code: 1010)"
 }
