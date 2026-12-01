@@ -4,8 +4,8 @@
   "tag": "v0.4.0",
   "apkName": "celldc-node-v0.4.0.apk",
   "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.0/celldc-node-v0.4.0.apk",
-  "sizeBytes": 52505994,
-  "sha256": "aea61703627714189231bcd22ac8c6a38398c74b48d4836f4eeadbf6180f0a35",
-  "publishedAt": "2026-12-01T13:47:20Z",
-  "notes": "- docs: v0.4.0 런타임 구조(RUNTIME/ARCHITECTURE) 갱신 · Play 등록 체크리스트(PLAY_STORE) · README"
+  "sizeBytes": 52505790,
+  "sha256": "2d23221c0b0e15b8bc28fc55783237cd0b42f96bdb79ed6767a9f36ec9635d6d",
+  "publishedAt": "2026-12-01T13:51:51Z",
+  "notes": "- fix(app): targetSdk 35 엣지투엣지 — 상태바·내비바 인셋만큼 비켜 그리기"
 }
