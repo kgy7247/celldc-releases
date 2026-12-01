@@ -1,11 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "0.3.1",
-  "tag": "v0.3.1",
-  "apkName": "celldc-node-v0.3.1.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.1/celldc-node-v0.3.1.apk",
-  "sizeBytes": 52249561,
-  "sha256": "2c6e7b6b5a68285fa4599c42e1d60f8442c1527a5d45c12c0de88a2034ebe69e",
-  "publishedAt": "2026-12-01T01:21:46Z",
-  "notes": "- fix(agent): 같은 모델 폰을 이름으로 구분할 때 노드 id가 겹치던 문제"
+  "versionCode": 6,
+  "versionName": "0.3.2",
+  "tag": "v0.3.2",
+  "apkName": "celldc-node-v0.3.2.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.2/celldc-node-v0.3.2.apk",
+  "sizeBytes": 54108152,
+  "sha256": "02fd608bcb0fed9eebf96839b34ef28c861122f32360683a720277f459d5879e",
+  "publishedAt": "2026-12-01T02:42:17Z",
+  "notes": "- feat(hub): 메인 폰 내장 허브 · 초대 QR/스캔 · v0.3.2 (versionCode 6)"
 }
