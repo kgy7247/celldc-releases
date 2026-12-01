@@ -1,11 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.2",
-  "tag": "v0.3.2",
-  "apkName": "celldc-node-v0.3.2.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.2/celldc-node-v0.3.2.apk",
-  "sizeBytes": 54108152,
-  "sha256": "02fd608bcb0fed9eebf96839b34ef28c861122f32360683a720277f459d5879e",
-  "publishedAt": "2026-12-01T02:42:17Z",
-  "notes": "- feat(hub): 메인 폰 내장 허브 · 초대 QR/스캔 · v0.3.2 (versionCode 6)"
+  "versionCode": 7,
+  "versionName": "0.3.3",
+  "tag": "v0.3.3",
+  "apkName": "celldc-node-v0.3.3.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.3/celldc-node-v0.3.3.apk",
+  "sizeBytes": 54108216,
+  "sha256": "779b8ab32431a319f68c556d0b1498744d6174e8d1702972601e7a981c4dcd81",
+  "publishedAt": "2026-12-01T03:02:12Z",
+  "notes": "- fix(qr,agent): QR 스캔 카메라 미바인딩·앱 실행 LD_LIBRARY_PATH 유실 핫픽스 (v0.3.3, versionCode 7)"
 }
