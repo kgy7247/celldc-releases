@@ -1,11 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "0.3.3",
-  "tag": "v0.3.3",
-  "apkName": "celldc-node-v0.3.3.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.3/celldc-node-v0.3.3.apk",
-  "sizeBytes": 54108216,
-  "sha256": "779b8ab32431a319f68c556d0b1498744d6174e8d1702972601e7a981c4dcd81",
-  "publishedAt": "2026-12-01T03:02:12Z",
-  "notes": "- fix(qr,agent): QR 스캔 카메라 미바인딩·앱 실행 LD_LIBRARY_PATH 유실 핫픽스 (v0.3.3, versionCode 7)"
+  "versionCode": 8,
+  "versionName": "0.3.4",
+  "tag": "v0.3.4",
+  "apkName": "celldc-node-v0.3.4.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.4/celldc-node-v0.3.4.apk",
+  "sizeBytes": 54141326,
+  "sha256": "7af8bffbb46775327d981f2e57a74d7364c4c2c6f3a602720f8ef33f79330007",
+  "publishedAt": "2026-12-01T04:42:51Z",
+  "notes": "- feat(tunnel,hub): 고정 터널 토큰 & 서브 폰 추종 (v0.3.4, versionCode 8)"
 }
