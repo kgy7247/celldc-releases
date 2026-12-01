@@ -5,7 +5,7 @@
   "apkName": "celldc-node-v0.3.6.apk",
   "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.6/celldc-node-v0.3.6.apk",
   "sizeBytes": 54353380,
-  "sha256": "1ca743f74198affe368f7ef866579ce1d1738942b458c9488ed2fe088b0bc0ce",
-  "publishedAt": "2026-12-01T07:40:40Z",
-  "notes": "- feat(monitor,app): 3색 도넛 파이·기기별 미니 바·활동 피드·할당 % 슬라이더 + 한/영 언어팩 (v0.3.6, versionCode 10)"
+  "sha256": "d93561ba70c82576a5857bef5b7261cd179b9a7be4426c739404fe2806288126",
+  "publishedAt": "2026-12-01T07:49:12Z",
+  "notes": "- polish(app): 관제 카드 좁은 화면 레이아웃 — 범례 가중치·기기명 말줄임"
 }
