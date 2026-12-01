@@ -4,17 +4,17 @@
   "tag": "v0.4.2",
   "apkName": "celldc-node-v0.4.2.apk",
   "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-node-v0.4.2.apk",
-  "sizeBytes": 52609161,
-  "sha256": "f1cee27152809d861583f604137257f98da8887e08860dc03691002e147d459e",
-  "publishedAt": "2026-12-01T19:36:08Z",
-  "notes": "- fix(agent): 안드로이드에서 capabilities.cpu.cores가 0이던 것 보정 (v0.4.4)",
+  "sizeBytes": 52611925,
+  "sha256": "7f41f19c551fb208f82584b29ebce236a42fd76b00d420f00200c8c502a508fe",
+  "publishedAt": "2026-12-01T20:15:12Z",
+  "notes": "- feat(agent): 추론 SSE 스트리밍 패스스루 + backend_unreachable 503 (v0.4.5)",
   "agent": {
-    "version": "0.4.4",
+    "version": "0.4.5",
     "tag": "v0.4.2",
-    "bundleName": "celldc-agent-v0.4.4.zip",
-    "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-agent-v0.4.4.zip",
-    "sizeBytes": 127560,
-    "sha256": "4df4f3fc88bca1fdd7d50702e5e690117db5ad176066c5a319d7f950ec900dac",
-    "publishedAt": "2026-12-01T19:36:18Z"
+    "bundleName": "celldc-agent-v0.4.5.zip",
+    "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-agent-v0.4.5.zip",
+    "sizeBytes": 128793,
+    "sha256": "789da0a921944e60efd3cbd76d1d56af907ef375d9ef82047fd2e042cd1fdba2",
+    "publishedAt": "2026-12-01T20:15:22Z"
   }
 }
