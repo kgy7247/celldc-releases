@@ -1,11 +1,11 @@
 {
-  "versionCode": 11,
-  "versionName": "0.3.7",
-  "tag": "v0.3.7",
-  "apkName": "celldc-node-v0.3.7.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.7/celldc-node-v0.3.7.apk",
-  "sizeBytes": 54370108,
-  "sha256": "9641424030af87c27631cc3838ee9ae4f2da8a44e193b279671dd2b6ddaefb6e",
-  "publishedAt": "2026-12-01T08:12:00Z",
-  "notes": "- docs(api): /llms.txt Cloudflare 차단 문구를 실측값으로 정정 (403 error code: 1010)"
+  "versionCode": 12,
+  "versionName": "0.3.8",
+  "tag": "v0.3.8",
+  "apkName": "celldc-node-v0.3.8.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.8/celldc-node-v0.3.8.apk",
+  "sizeBytes": 54396436,
+  "sha256": "93f6c38db1ee773892ef1f410efe2c4aa06f6ea1773021d776853df954a990a7",
+  "publishedAt": "2026-12-01T08:55:51Z",
+  "notes": "- feat(provision,app): 공초 6탭 QR 무인 설치·자동 허브 합류 (v0.3.8, versionCode 12)"
 }
