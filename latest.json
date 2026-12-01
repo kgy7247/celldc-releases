@@ -4,17 +4,17 @@
   "tag": "v0.4.2",
   "apkName": "celldc-node-v0.4.2.apk",
   "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-node-v0.4.2.apk",
-  "sizeBytes": 52608345,
-  "sha256": "fe6e9906f6e3c166d8f6fe1d57f7998f01fd80beafa83b0831f26de211718805",
-  "publishedAt": "2026-12-01T19:28:35Z",
-  "notes": "- test(agent): 실기기 0.4.3 검증 스크립트 — 인라인 앱으로 GPU/NPU·LLM API·대시보드 확인 후 정리",
+  "sizeBytes": 52609161,
+  "sha256": "f1cee27152809d861583f604137257f98da8887e08860dc03691002e147d459e",
+  "publishedAt": "2026-12-01T19:36:08Z",
+  "notes": "- fix(agent): 안드로이드에서 capabilities.cpu.cores가 0이던 것 보정 (v0.4.4)",
   "agent": {
-    "version": "0.4.3",
+    "version": "0.4.4",
     "tag": "v0.4.2",
-    "bundleName": "celldc-agent-v0.4.3.zip",
-    "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-agent-v0.4.3.zip",
-    "sizeBytes": 127343,
-    "sha256": "4ac8481fa4d3c38c9d6702a4289e23dc016c83d27c994a6902eee2cd29beaa7c",
-    "publishedAt": "2026-12-01T19:28:45Z"
+    "bundleName": "celldc-agent-v0.4.4.zip",
+    "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-agent-v0.4.4.zip",
+    "sizeBytes": 127560,
+    "sha256": "4df4f3fc88bca1fdd7d50702e5e690117db5ad176066c5a319d7f950ec900dac",
+    "publishedAt": "2026-12-01T19:36:18Z"
   }
 }
