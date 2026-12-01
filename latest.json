@@ -1,11 +1,11 @@
 {
-  "versionCode": 9,
-  "versionName": "0.3.5",
-  "tag": "v0.3.5",
-  "apkName": "celldc-node-v0.3.5.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.5/celldc-node-v0.3.5.apk",
-  "sizeBytes": 54174984,
-  "sha256": "1dbaae57e0a28ff53f03f1d029eb7add2459216164a3e9609b3e488c794b46bc",
-  "publishedAt": "2026-12-01T06:55:11Z",
-  "notes": "- polish(app): 병렬 처리 설정 저장 실패 시 스위치를 에이전트 값으로 되돌림"
+  "versionCode": 10,
+  "versionName": "0.3.6",
+  "tag": "v0.3.6",
+  "apkName": "celldc-node-v0.3.6.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.6/celldc-node-v0.3.6.apk",
+  "sizeBytes": 54353380,
+  "sha256": "1ca743f74198affe368f7ef866579ce1d1738942b458c9488ed2fe088b0bc0ce",
+  "publishedAt": "2026-12-01T07:40:40Z",
+  "notes": "- feat(monitor,app): 3색 도넛 파이·기기별 미니 바·활동 피드·할당 % 슬라이더 + 한/영 언어팩 (v0.3.6, versionCode 10)"
 }
