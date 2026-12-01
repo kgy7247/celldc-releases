@@ -1,11 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "0.3.4",
-  "tag": "v0.3.4",
-  "apkName": "celldc-node-v0.3.4.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.4/celldc-node-v0.3.4.apk",
-  "sizeBytes": 54141326,
-  "sha256": "d1d0c7949e36862b3e090bb5c8ed2aea13bb5a60afdfcbb2389859a2c41e3121",
-  "publishedAt": "2026-12-01T04:49:12Z",
-  "notes": "- polish(app): 버전 배너 문구를 '메인 폰 버전(v0.3.4)과 다릅니다'로 맞추고 v 접두 정규화"
+  "versionCode": 9,
+  "versionName": "0.3.5",
+  "tag": "v0.3.5",
+  "apkName": "celldc-node-v0.3.5.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.5/celldc-node-v0.3.5.apk",
+  "sizeBytes": 54174984,
+  "sha256": "4c132adee624475c0080f3d0de0597ce5e28e1da64fcfb49bf7d3c0d323140ff",
+  "publishedAt": "2026-12-01T06:49:36Z",
+  "notes": "- feat(proxy,cluster): 앱 리버스 프록시 · 폰당 3워커 병렬 처리 (v0.3.5, versionCode 9)"
 }
