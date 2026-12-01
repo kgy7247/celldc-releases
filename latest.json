@@ -5,7 +5,7 @@
   "apkName": "celldc-node-v0.3.5.apk",
   "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.5/celldc-node-v0.3.5.apk",
   "sizeBytes": 54174984,
-  "sha256": "4c132adee624475c0080f3d0de0597ce5e28e1da64fcfb49bf7d3c0d323140ff",
-  "publishedAt": "2026-12-01T06:49:36Z",
-  "notes": "- feat(proxy,cluster): 앱 리버스 프록시 · 폰당 3워커 병렬 처리 (v0.3.5, versionCode 9)"
+  "sha256": "1dbaae57e0a28ff53f03f1d029eb7add2459216164a3e9609b3e488c794b46bc",
+  "publishedAt": "2026-12-01T06:55:11Z",
+  "notes": "- polish(app): 병렬 처리 설정 저장 실패 시 스위치를 에이전트 값으로 되돌림"
 }
