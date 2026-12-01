@@ -1,11 +1,11 @@
 {
-  "versionCode": 13,
-  "versionName": "0.3.9",
-  "tag": "v0.3.9",
-  "apkName": "celldc-node-v0.3.9.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.9/celldc-node-v0.3.9.apk",
-  "sizeBytes": 54396436,
-  "sha256": "6dbf7b0cf9bdc396bd753039ffc7c743b6fcda7e32ba7f9570a87313defde450",
-  "publishedAt": "2026-12-01T09:59:05Z",
-  "notes": "- fix(provision): 공초 6탭 QR 설치 후 마법사가 RESULT_OK를 못 받아 빈 화면에 멈추던 버그 (v0.3.9, versionCode 13)"
+  "versionCode": 14,
+  "versionName": "0.4.0",
+  "tag": "v0.4.0",
+  "apkName": "celldc-node-v0.4.0.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.0/celldc-node-v0.4.0.apk",
+  "sizeBytes": 52505994,
+  "sha256": "aea61703627714189231bcd22ac8c6a38398c74b48d4836f4eeadbf6180f0a35",
+  "publishedAt": "2026-12-01T13:47:20Z",
+  "notes": "- docs: v0.4.0 런타임 구조(RUNTIME/ARCHITECTURE) 갱신 · Play 등록 체크리스트(PLAY_STORE) · README"
 }
