@@ -5,9 +5,9 @@
   "apkName": "celldc-node-v0.4.2.apk",
   "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-node-v0.4.2.apk",
   "sizeBytes": 52611925,
-  "sha256": "7f41f19c551fb208f82584b29ebce236a42fd76b00d420f00200c8c502a508fe",
-  "publishedAt": "2026-12-01T20:15:12Z",
-  "notes": "- feat(agent): 추론 SSE 스트리밍 패스스루 + backend_unreachable 503 (v0.4.5)",
+  "sha256": "a92630e0d4a80b1920827702e43f9f9eb4c07e5f1c8678d66b3dbc98842a6ef1",
+  "publishedAt": "2026-12-01T20:58:29Z",
+  "notes": "- feat(mini-llm): 폰 안에서 도는 GGUF 추론(WASM) — 빌드·배포 도구와 실측 기록",
   "agent": {
     "version": "0.4.5",
     "tag": "v0.4.2",
@@ -15,6 +15,6 @@
     "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-agent-v0.4.5.zip",
     "sizeBytes": 128793,
     "sha256": "789da0a921944e60efd3cbd76d1d56af907ef375d9ef82047fd2e042cd1fdba2",
-    "publishedAt": "2026-12-01T20:15:22Z"
+    "publishedAt": "2026-12-01T20:58:38Z"
   }
 }
