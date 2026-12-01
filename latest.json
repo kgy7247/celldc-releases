@@ -4,8 +4,8 @@
   "tag": "v0.4.1",
   "apkName": "celldc-node-v0.4.1.apk",
   "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.1/celldc-node-v0.4.1.apk",
-  "sizeBytes": 52533750,
-  "sha256": "771f5d2e35c05d29bb743eec1e78204922732d1dc8ebc40d5dd2f7ba05f469f7",
-  "publishedAt": "2026-12-01T14:48:48Z",
-  "notes": "- feat(app,agent): 하단 3탭 UI(홈·기기·설정) · 웹 관제 대시보드 /dashboard (v0.4.1, versionCode 15)"
+  "sizeBytes": 52533614,
+  "sha256": "6c86fef0e48f8ddfe52489906510251b78d2ae417113a99ca10a76a6a0132deb",
+  "publishedAt": "2026-12-01T14:59:25Z",
+  "notes": "- chore: JVM 크래시 덤프(hs_err_pid/replay_pid)를 저장소에서 빼고 .gitignore에 추가"
 }
