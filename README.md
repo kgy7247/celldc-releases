@@ -7,11 +7,13 @@
 
 1. 아래 **최신 릴리즈**에서 `celldc-node-v<버전>.apk`를 내려받습니다.
    - 최신 릴리즈: https://github.com/kgy7247/celldc-releases/releases/latest
-   - 파일: `celldc-node-v0.3.0.apk` (약 50MB)
+   - 파일: `celldc-node-v0.3.1.apk` (약 50MB)
 2. 폰에서 APK를 열고, 물으면 **이 출처의 앱 설치 허용**(설정 → 앱 → CellDC Node → 알 수 없는 앱 설치)을 켭니다.
 3. 설치 후 앱을 열어 **[노드 시작]** → **[에이전트 연결 링크 만들기]** 순서로 진행합니다.
+4. 공폰이 2대 이상이면 **[클러스터 연결 (중앙 허브)]** 카드에 허브 주소와 클러스터 키를 넣고
+   **[저장하고 허브에 연결]** 을 누르면 스펙이 하나로 합산됩니다(v0.3.1+).
 
-> **v0.2.0 → v0.3.0은 서명이 다릅니다.**
+> **v0.2.0 → v0.3.0은 서명이 다릅니다(이미 v0.3.x를 쓰고 있다면 해당 없음).**
 > v0.2.0은 임시(debug) 키로 서명되어 있어 v0.3.0을 덮어쓸 수 없습니다.
 > 이번 한 번만 기존 앱을 **제거한 뒤** 설치해 주세요. v0.3.0부터는 서명이 고정되므로
 > 이후 버전은 앱 안의 **[업데이트 확인] → [업데이트 설치]** 로 그대로 업데이트됩니다.
@@ -28,15 +30,15 @@ https://raw.githubusercontent.com/kgy7247/celldc-releases/main/latest.json
 
 ```json
 {
-  "versionCode": 4,
-  "versionName": "0.3.0",
-  "tag": "v0.3.0",
-  "apkName": "celldc-node-v0.3.0.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.0/celldc-node-v0.3.0.apk",
-  "sizeBytes": 52216287,
-  "sha256": "53dca85dcdc335996056e83ab09a1d588273e27e79c38978c2dba3f2c8562034",
-  "publishedAt": "2026-12-01T01:00:07Z",
-  "notes": "- 변경 사항 요약"
+  "versionCode": 5,
+  "versionName": "0.3.1",
+  "tag": "v0.3.1",
+  "apkName": "celldc-node-v0.3.1.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.1/celldc-node-v0.3.1.apk",
+  "sizeBytes": 52249561,
+  "sha256": "2c6e7b6b5a68285fa4599c42e1d60f8442c1527a5d45c12c0de88a2034ebe69e",
+  "publishedAt": "2026-12-01T01:21:46Z",
+  "notes": "- 클러스터 연결(중앙 허브) 카드 · 기기 이름(localhost) 수정 · 허브 하트비트"
 }
 ```
 
@@ -48,6 +50,7 @@ https://raw.githubusercontent.com/kgy7247/celldc-releases/main/latest.json
 
 | 태그 | 버전 | versionCode | 서명 | 비고 |
 | --- | --- | --- | --- | --- |
+| v0.3.1 | 0.3.1 | 5 | 고정 키 (SHA-256 `df47e3…5c42`) | 클러스터 연결(중앙 허브) 카드, 기기 이름 수정 |
 | v0.3.0 | 0.3.0 | 4 | 고정 키 (SHA-256 `df47e3…5c42`) | 인앱 업데이트 도입, 최초 배포 |
 | (v0.2.0) | 0.2.0 | 3 | 임시 debug 키 | 인앱 업데이트 없음, 이 저장소 이전 배포 |
 
