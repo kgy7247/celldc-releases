@@ -5,9 +5,9 @@
   "apkName": "celldc-node-v0.4.2.apk",
   "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-node-v0.4.2.apk",
   "sizeBytes": 52608345,
-  "sha256": "fb18d230004f855759c83f3056e6006304963c76d147453bc6056514d5261867",
-  "publishedAt": "2026-12-01T19:24:41Z",
-  "notes": "- feat(agent): GPU·NPU 감지 + 미니 LLM 슬롯 틀 (v0.4.3)",
+  "sha256": "fe6e9906f6e3c166d8f6fe1d57f7998f01fd80beafa83b0831f26de211718805",
+  "publishedAt": "2026-12-01T19:28:35Z",
+  "notes": "- test(agent): 실기기 0.4.3 검증 스크립트 — 인라인 앱으로 GPU/NPU·LLM API·대시보드 확인 후 정리",
   "agent": {
     "version": "0.4.3",
     "tag": "v0.4.2",
@@ -15,6 +15,6 @@
     "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-agent-v0.4.3.zip",
     "sizeBytes": 127343,
     "sha256": "4ac8481fa4d3c38c9d6702a4289e23dc016c83d27c994a6902eee2cd29beaa7c",
-    "publishedAt": "2026-12-01T19:24:50Z"
+    "publishedAt": "2026-12-01T19:28:45Z"
   }
 }
