@@ -5,7 +5,7 @@
   "apkName": "celldc-node-v0.3.8.apk",
   "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.3.8/celldc-node-v0.3.8.apk",
   "sizeBytes": 54396436,
-  "sha256": "93f6c38db1ee773892ef1f410efe2c4aa06f6ea1773021d776853df954a990a7",
-  "publishedAt": "2026-12-01T08:55:51Z",
-  "notes": "- feat(provision,app): 공초 6탭 QR 무인 설치·자동 허브 합류 (v0.3.8, versionCode 12)"
+  "sha256": "7a406e70cbce5c52fb5866a9663f219dbb4300ec4a16b4c67f095dc8f7d496e3",
+  "publishedAt": "2026-12-01T09:04:17Z",
+  "notes": "- fix(provision): 프로비저닝 완료 시 허브 설정이 저장됐으면 에이전트를 새 설정으로 재기동"
 }
