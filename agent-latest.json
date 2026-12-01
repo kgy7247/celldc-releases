@@ -1,13 +1,13 @@
 {
   "agentVersion": "0.4.4",
   "version": "0.4.4",
-  "tag": "v0.4.4",
+  "tag": "v0.4.2",
   "agentBundleName": "celldc-agent-v0.4.4.zip",
-  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.4/celldc-agent-v0.4.4.zip",
+  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-agent-v0.4.4.zip",
   "agentSizeBytes": 127560,
   "agentSha256": "4df4f3fc88bca1fdd7d50702e5e690117db5ad176066c5a319d7f950ec900dac",
   "appVersionName": "0.4.2",
   "appVersionCode": 16,
-  "publishedAt": "2026-12-01T19:33:49Z",
-  "notes": "로직 번들 0.4.4 — /api/capabilities cpu.cores가 안드로이드에서 0이던 것 보정(셸 실측 스펙 우선, cores_source 표기) · APK 재설치 없음"
+  "publishedAt": "2026-12-01T19:36:18Z",
+  "notes": "로직 번들 0.4.4 (앱 0.4.2) — APK 설치 없이 적용"
 }
