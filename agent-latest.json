@@ -1,13 +1,13 @@
 {
-  "agentVersion": "0.4.6",
-  "version": "0.4.6",
-  "tag": "v0.4.6",
-  "agentBundleName": "celldc-agent-v0.4.6.zip",
-  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.6/celldc-agent-v0.4.6.zip",
+  "agentVersion": "0.4.7",
+  "version": "0.4.7",
+  "tag": "v0.4.7",
+  "agentBundleName": "celldc-agent-v0.4.7.zip",
+  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.7/celldc-agent-v0.4.7.zip",
   "agentSizeBytes": 131965,
-  "agentSha256": "d67462e1fb2b9f0a64791b6fdf0324ff67fcdd6172c8e858396eb9a7e054a59c",
-  "appVersionName": "0.4.6",
-  "appVersionCode": 17,
-  "publishedAt": "2026-12-02T00:30:00Z",
-  "notes": "로직 번들 0.4.6 (앱 0.4.6) — APK 설치 없이 적용"
+  "agentSha256": "632965153f662c09f4e8ca08b3278c2913025b015f3cb0586b52eae7c656b094",
+  "appVersionName": "0.4.7",
+  "appVersionCode": 18,
+  "publishedAt": "2026-12-02T05:14:44Z",
+  "notes": "로직 번들 0.4.7 — 미니 LLM stop 시 자식 llama-server 정리(앱 배포는 hub 경유)"
 }
