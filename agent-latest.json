@@ -1,13 +1,13 @@
 {
-  "agentVersion": "0.4.7",
-  "version": "0.4.7",
-  "tag": "v0.4.8",
-  "agentBundleName": "celldc-agent-v0.4.7.zip",
-  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.8/celldc-agent-v0.4.7.zip",
-  "agentSizeBytes": 131965,
-  "agentSha256": "632965153f662c09f4e8ca08b3278c2913025b015f3cb0586b52eae7c656b094",
+  "agentVersion": "0.4.9",
+  "version": "0.4.9",
+  "tag": "v0.4.9",
+  "agentBundleName": "celldc-agent-v0.4.9.zip",
+  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.9/celldc-agent-v0.4.9.zip",
+  "agentSizeBytes": 132330,
+  "agentSha256": "8d8b0158c01ed19d5499b5ba01be69c8c551edf6dd52df5b3b43e0263abb2862",
   "appVersionName": "0.4.8",
   "appVersionCode": 19,
-  "publishedAt": "2026-12-02T06:42:59Z",
-  "notes": "로직 번들 0.4.7 (앱 0.4.8) — APK 설치 없이 적용"
+  "publishedAt": "2026-12-02T23:35:55Z",
+  "notes": "로직 번들 0.4.9 (앱 0.4.8) — APK 설치 없이 적용"
 }
