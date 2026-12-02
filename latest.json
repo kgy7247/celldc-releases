@@ -1,20 +1,20 @@
 {
-  "versionCode": 16,
-  "versionName": "0.4.2",
-  "tag": "v0.4.2",
-  "apkName": "celldc-node-v0.4.2.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-node-v0.4.2.apk",
-  "sizeBytes": 52611925,
-  "sha256": "a92630e0d4a80b1920827702e43f9f9eb4c07e5f1c8678d66b3dbc98842a6ef1",
-  "publishedAt": "2026-12-01T20:58:29Z",
-  "notes": "- feat(mini-llm): 폰 안에서 도는 GGUF 추론(WASM) — 빌드·배포 도구와 실측 기록",
+  "versionCode": 17,
+  "versionName": "0.4.6",
+  "tag": "v0.4.6",
+  "apkName": "celldc-node-v0.4.6.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.6/celldc-node-v0.4.6.apk",
+  "sizeBytes": 76942672,
+  "sha256": "57f2524fb7a0a0a5256b1739de3305679951326409830c8900a322b092cda929",
+  "publishedAt": "2026-12-02T00:24:33Z",
+  "notes": "- feat(native): APK 내장 llama-server — NDK arm64 NEON + Vulkan (v0.4.6, versionCode 17)",
   "agent": {
-    "version": "0.4.5",
-    "tag": "v0.4.2",
-    "bundleName": "celldc-agent-v0.4.5.zip",
-    "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.2/celldc-agent-v0.4.5.zip",
-    "sizeBytes": 128793,
-    "sha256": "789da0a921944e60efd3cbd76d1d56af907ef375d9ef82047fd2e042cd1fdba2",
-    "publishedAt": "2026-12-01T20:58:38Z"
+    "version": "0.4.6",
+    "tag": "v0.4.6",
+    "bundleName": "celldc-agent-v0.4.6.zip",
+    "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.6/celldc-agent-v0.4.6.zip",
+    "sizeBytes": 131965,
+    "sha256": "d67462e1fb2b9f0a64791b6fdf0324ff67fcdd6172c8e858396eb9a7e054a59c",
+    "publishedAt": "2026-12-02T00:24:33Z"
   }
 }
