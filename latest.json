@@ -1,20 +1,20 @@
 {
-  "versionCode": 17,
-  "versionName": "0.4.6",
-  "tag": "v0.4.6",
-  "apkName": "celldc-node-v0.4.6.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.6/celldc-node-v0.4.6.apk",
-  "sizeBytes": 76942504,
-  "sha256": "5cf4ef4085a645727bc4c4c2f5fe36cd6fddbcf81a1eded50321c5ab9f2c5051",
-  "publishedAt": "2026-12-02T00:29:48Z",
-  "notes": "- docs(native): llama-server 안드로이드 빌드 스크립트·셰이더 래퍼·미니 LLM README",
+  "versionCode": 19,
+  "versionName": "0.4.8",
+  "tag": "v0.4.8",
+  "apkName": "celldc-node-v0.4.8.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.8/celldc-node-v0.4.8.apk",
+  "sizeBytes": 76947552,
+  "sha256": "c69c4825d1d29b752363b2b86c4eba659acee0117afd76789d417b614aa39f1c",
+  "publishedAt": "2026-12-02T06:42:48Z",
+  "notes": "- feat(playstore): v0.4.8 — Play 심사 반려 요소 제거 · AdMob 배너 · 개인정보처리방침",
   "agent": {
-    "version": "0.4.6",
-    "tag": "v0.4.6",
-    "bundleName": "celldc-agent-v0.4.6.zip",
-    "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.6/celldc-agent-v0.4.6.zip",
+    "version": "0.4.7",
+    "tag": "v0.4.8",
+    "bundleName": "celldc-agent-v0.4.7.zip",
+    "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.8/celldc-agent-v0.4.7.zip",
     "sizeBytes": 131965,
-    "sha256": "d67462e1fb2b9f0a64791b6fdf0324ff67fcdd6172c8e858396eb9a7e054a59c",
-    "publishedAt": "2026-12-02T00:30:00Z"
+    "sha256": "632965153f662c09f4e8ca08b3278c2913025b015f3cb0586b52eae7c656b094",
+    "publishedAt": "2026-12-02T06:42:59Z"
   }
 }
