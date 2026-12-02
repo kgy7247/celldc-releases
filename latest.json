@@ -4,10 +4,10 @@
   "tag": "v0.4.6",
   "apkName": "celldc-node-v0.4.6.apk",
   "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.6/celldc-node-v0.4.6.apk",
-  "sizeBytes": 76942672,
-  "sha256": "57f2524fb7a0a0a5256b1739de3305679951326409830c8900a322b092cda929",
-  "publishedAt": "2026-12-02T00:24:33Z",
-  "notes": "- feat(native): APK 내장 llama-server — NDK arm64 NEON + Vulkan (v0.4.6, versionCode 17)",
+  "sizeBytes": 76942504,
+  "sha256": "5cf4ef4085a645727bc4c4c2f5fe36cd6fddbcf81a1eded50321c5ab9f2c5051",
+  "publishedAt": "2026-12-02T00:29:48Z",
+  "notes": "- docs(native): llama-server 안드로이드 빌드 스크립트·셰이더 래퍼·미니 LLM README",
   "agent": {
     "version": "0.4.6",
     "tag": "v0.4.6",
@@ -15,6 +15,6 @@
     "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.6/celldc-agent-v0.4.6.zip",
     "sizeBytes": 131965,
     "sha256": "d67462e1fb2b9f0a64791b6fdf0324ff67fcdd6172c8e858396eb9a7e054a59c",
-    "publishedAt": "2026-12-02T00:24:33Z"
+    "publishedAt": "2026-12-02T00:30:00Z"
   }
 }
