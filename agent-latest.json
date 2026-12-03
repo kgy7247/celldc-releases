@@ -1,13 +1,13 @@
 {
-  "agentVersion": "0.4.9",
-  "version": "0.4.9",
-  "tag": "v0.4.9",
-  "agentBundleName": "celldc-agent-v0.4.9.zip",
-  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.9/celldc-agent-v0.4.9.zip",
-  "agentSizeBytes": 132330,
-  "agentSha256": "8d8b0158c01ed19d5499b5ba01be69c8c551edf6dd52df5b3b43e0263abb2862",
+  "agentVersion": "0.4.10",
+  "version": "0.4.10",
+  "tag": "v0.4.10",
+  "agentBundleName": "celldc-agent-v0.4.10.zip",
+  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.10/celldc-agent-v0.4.10.zip",
+  "agentSizeBytes": 135802,
+  "agentSha256": "22f823ab39af0bfdaed93cbbab145eaba63a1fc7f01d557198ec7b1c424bfda1",
   "appVersionName": "0.4.8",
   "appVersionCode": 19,
-  "publishedAt": "2026-12-02T23:35:55Z",
-  "notes": "로직 번들 0.4.9 (앱 0.4.8) — APK 설치 없이 적용"
+  "publishedAt": "2026-12-03T00:02:33Z",
+  "notes": "로직 번들 0.4.10 — 터널 진단: 종료 코드·stderr를 홈 \"최근 활동\"에 표시 · cloudflared --metrics 루프백 고정"
 }
