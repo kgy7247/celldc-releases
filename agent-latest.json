@@ -1,13 +1,13 @@
 {
-  "agentVersion": "0.4.10",
-  "version": "0.4.10",
-  "tag": "v0.4.10",
-  "agentBundleName": "celldc-agent-v0.4.10.zip",
-  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.10/celldc-agent-v0.4.10.zip",
-  "agentSizeBytes": 140881,
-  "agentSha256": "4789d2d6bc915ea58ad0aa786d703d2420df2827ea57cee3ba021b5e4882ae43",
+  "agentVersion": "0.4.11",
+  "version": "0.4.11",
+  "tag": "v0.4.11",
+  "agentBundleName": "celldc-agent-v0.4.11.zip",
+  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.11/celldc-agent-v0.4.11.zip",
+  "agentSizeBytes": 145244,
+  "agentSha256": "8108cb0c60c8a82bc9a3446c96b037d2451c2b4d6c18bf237fedcf0984128b6a",
   "appVersionName": "0.4.8",
   "appVersionCode": 19,
-  "publishedAt": "2026-12-03T00:32:37Z",
-  "notes": "로직 번들 0.4.10 — 터널 진단(SRV/DoH 우회·종료 코드·stderr 전체 표시) · quick은 Registered 확인 후 연결 표시 · --metrics 루프백 고정"
+  "publishedAt": "2026-12-03T01:25:09Z",
+  "notes": "DNS edge discovery and tunnel lifecycle/logging fixes; Android UI unchanged"
 }
