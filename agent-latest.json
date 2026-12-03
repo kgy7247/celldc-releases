@@ -4,10 +4,10 @@
   "tag": "v0.4.10",
   "agentBundleName": "celldc-agent-v0.4.10.zip",
   "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.10/celldc-agent-v0.4.10.zip",
-  "agentSizeBytes": 135802,
-  "agentSha256": "22f823ab39af0bfdaed93cbbab145eaba63a1fc7f01d557198ec7b1c424bfda1",
+  "agentSizeBytes": 140881,
+  "agentSha256": "4789d2d6bc915ea58ad0aa786d703d2420df2827ea57cee3ba021b5e4882ae43",
   "appVersionName": "0.4.8",
   "appVersionCode": 19,
-  "publishedAt": "2026-12-03T00:02:33Z",
-  "notes": "로직 번들 0.4.10 — 터널 진단: 종료 코드·stderr를 홈 \"최근 활동\"에 표시 · cloudflared --metrics 루프백 고정"
+  "publishedAt": "2026-12-03T00:32:37Z",
+  "notes": "로직 번들 0.4.10 — 터널 진단(SRV/DoH 우회·종료 코드·stderr 전체 표시) · quick은 Registered 확인 후 연결 표시 · --metrics 루프백 고정"
 }
