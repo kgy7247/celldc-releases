@@ -1,13 +1,13 @@
 {
-  "agentVersion": "0.4.12",
-  "version": "0.4.12",
-  "tag": "v0.4.12",
-  "agentBundleName": "celldc-agent-v0.4.12.zip",
-  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.12/celldc-agent-v0.4.12.zip",
-  "agentSizeBytes": 147395,
-  "agentSha256": "d7e18c6807e943e6ddc95333eb7a05d393f700cb0f395afd47f4ad9fa2ae532d",
-  "appVersionName": "0.4.12",
-  "appVersionCode": 21,
-  "publishedAt": "2026-12-04T07:41:33Z",
-  "notes": "로직 번들 0.4.12 (앱 0.4.12) — APK 설치 없이 적용"
+  "agentVersion": "0.4.13",
+  "version": "0.4.13",
+  "tag": "v0.4.13",
+  "agentBundleName": "celldc-agent-v0.4.13.zip",
+  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.13/celldc-agent-v0.4.13.zip",
+  "agentSizeBytes": 148898,
+  "agentSha256": "b8c50c2121db536e66ab258f850b86131ea18a2502fdc545ab28220e6f89b6ba",
+  "appVersionName": "0.4.13",
+  "appVersionCode": 22,
+  "publishedAt": "2026-12-04T10:10:57Z",
+  "notes": "터널 중지 경쟁 상태·로그 꼬리 유실 수정, DoH 응답 상한·전체 시간 상한, 최근 활동 전체 표시·복사"
 }
