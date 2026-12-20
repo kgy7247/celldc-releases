@@ -1,13 +1,13 @@
 {
-  "agentVersion": "0.4.13",
-  "version": "0.4.13",
-  "tag": "v0.4.13",
-  "agentBundleName": "celldc-agent-v0.4.13.zip",
-  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.13/celldc-agent-v0.4.13.zip",
-  "agentSizeBytes": 148898,
-  "agentSha256": "b8c50c2121db536e66ab258f850b86131ea18a2502fdc545ab28220e6f89b6ba",
-  "appVersionName": "0.4.13",
-  "appVersionCode": 22,
-  "publishedAt": "2026-12-04T10:10:57Z",
-  "notes": "터널 중지 경쟁 상태·로그 꼬리 유실 수정, DoH 응답 상한·전체 시간 상한, 최근 활동 전체 표시·복사"
+  "agentVersion": "0.4.18",
+  "version": "0.4.18",
+  "tag": "v0.4.18",
+  "agentBundleName": "celldc-agent-v0.4.18.zip",
+  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.18/celldc-agent-v0.4.18.zip",
+  "agentSizeBytes": 198423,
+  "agentSha256": "816617220bcd7ae83a3c44ecaa993c53bf8cc9846a3b5535626ce3b6b1345253",
+  "appVersionName": "0.4.18",
+  "appVersionCode": 27,
+  "publishedAt": "2026-12-20T06:46:37Z",
+  "notes": "자동 워치독 — 5분마다 터널·앱 점검, 연속 2회 이상 시 자동 소프트 재부팅 (쿨다운 15분)"
 }
