@@ -1,13 +1,13 @@
 {
-  "agentVersion": "0.4.18",
-  "version": "0.4.18",
-  "tag": "v0.4.18",
-  "agentBundleName": "celldc-agent-v0.4.18.zip",
-  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.18/celldc-agent-v0.4.18.zip",
+  "agentVersion": "0.4.19",
+  "version": "0.4.19",
+  "tag": "v0.4.19",
+  "agentBundleName": "celldc-agent-v0.4.19.zip",
+  "agentBundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.19/celldc-agent-v0.4.19.zip",
   "agentSizeBytes": 198423,
-  "agentSha256": "816617220bcd7ae83a3c44ecaa993c53bf8cc9846a3b5535626ce3b6b1345253",
-  "appVersionName": "0.4.18",
-  "appVersionCode": 27,
-  "publishedAt": "2026-12-20T06:46:37Z",
-  "notes": "자동 워치독 — 5분마다 터널·앱 점검, 연속 2회 이상 시 자동 소프트 재부팅 (쿨다운 15분)"
+  "agentSha256": "665ddd403b9ad193cb556ecb70aaea0f11351292d586aef1f23d7e03ba724502",
+  "appVersionName": "0.4.19",
+  "appVersionCode": 28,
+  "publishedAt": "2026-12-21T00:51:20Z",
+  "notes": "도움말 탭·작업 템플릿 4종·AI 프롬프트 복사 (v0.4.19 · 앱 0.4.19/28)"
 }
