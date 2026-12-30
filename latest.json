@@ -1,20 +1,20 @@
 {
-  "versionCode": 19,
-  "versionName": "0.4.8",
-  "tag": "v0.4.8",
-  "apkName": "celldc-node-v0.4.8.apk",
-  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.8/celldc-node-v0.4.8.apk",
-  "sizeBytes": 76947552,
-  "sha256": "c69c4825d1d29b752363b2b86c4eba659acee0117afd76789d417b614aa39f1c",
-  "publishedAt": "2026-12-02T06:42:48Z",
-  "notes": "- feat(playstore): v0.4.8 — Play 심사 반려 요소 제거 · AdMob 배너 · 개인정보처리방침",
+  "versionCode": 29,
+  "versionName": "0.5.0",
+  "tag": "v0.5.0",
+  "apkName": "celldc-node-v0.5.0.apk",
+  "apkUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.5.0/celldc-node-v0.5.0.apk",
+  "sizeBytes": 77611969,
+  "sha256": "d538e3d3e85121834db380d8d1c97d20441ddd153570e0867cdb766b08d3b250",
+  "publishedAt": "2026-12-30T08:19:47Z",
+  "notes": "- fix(ci): build-apk 저장 용량 쿼터 초과 대응 — Gradle 캐시 비활성화·아티팩트 보존 3일·업로드 실패는 경고만 남기고 계속",
   "agent": {
-    "version": "0.4.7",
-    "tag": "v0.4.8",
-    "bundleName": "celldc-agent-v0.4.7.zip",
-    "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.4.8/celldc-agent-v0.4.7.zip",
-    "sizeBytes": 131965,
-    "sha256": "632965153f662c09f4e8ca08b3278c2913025b015f3cb0586b52eae7c656b094",
-    "publishedAt": "2026-12-02T06:42:59Z"
+    "version": "0.5.0",
+    "tag": "v0.5.0",
+    "bundleName": "celldc-agent-v0.5.0.zip",
+    "bundleUrl": "https://github.com/kgy7247/celldc-releases/releases/download/v0.5.0/celldc-agent-v0.5.0.zip",
+    "sizeBytes": 208140,
+    "sha256": "cefc357241419d819e8914b20ba4cb9f0643da7f4ff61ce243abbf9d4e1c707b",
+    "publishedAt": "2026-12-30T08:20:00Z"
   }
 }
